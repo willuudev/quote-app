@@ -1,0 +1,9 @@
+
+body.dark-mode {
+    background-color: #1e1e2e;
+    color: white;
+}
+body.dark-mode .quote-card {
+    background-color: #333344;
+    color: white;
+}
