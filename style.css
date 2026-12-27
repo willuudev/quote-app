@@ -45,3 +45,6 @@ body.dark-mode .quote-card {
     background-color: #333344;
     color: white;
 }
+.quote-card.is-favorite {
+    border: 3px solid gold;
+}
