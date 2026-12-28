@@ -1,0 +1,50 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+footer {
+    position: fixed;
+    bottom: 10px;
+    left: 10px;
+}
+.quote-card {
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 30px;
+    transition: box-shadow 0.3s ease;
+}
+.quote-card:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+body.dark-mode .quote-card {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .quote-card:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.8);
+}
+body.dark-mode {
+    background-color: #1e1e2e;
+    color: white;
+}
+body.dark-mode .quote-card {
+    background-color: #333344;
+    color: white;
+}
+.quote-card.is-favorite {
+    border: 3px solid gold;
+}
