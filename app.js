@@ -9,7 +9,9 @@ themeBtn.addEventListener('click', () => {
         themeBtn.textContent = 'Darkmode';
     }
 });
+
 let quotes = [];
+
 function loadQuotes() {
     fetch('quotes.json')
         .then(response => response.json())
@@ -21,7 +23,18 @@ function loadQuotes() {
             console.log('Fel vid hämtning:', error);
         });
 }
+function displayRandomQuote() {
+    const randomIndex = Math.floor(Math.random() * quotes.length);
+    const selectedQuote = quotes[randomIndex];
+
+    document.querySelector('#quote-text').textContent = selectedQuote.quote;
+    document.querySelector('#quote-author').textContent = selectedQuote.author;
+    document.querySelector('#quote-category').textContent = selectedQuote.category;
+}
 document.addEventListener('DOMContentLoaded', () => {
     console.log('Sidan har laddats');
     loadQuotes();
+
+    const newQuoteBtn = document.querySelector('#new-quote-btn');
+    newQuoteBtn.addEventListener('click', displayRandomQuote);
 });
